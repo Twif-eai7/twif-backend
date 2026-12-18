@@ -39,6 +39,7 @@ const internationalCourierLogsRoutes = require('./routes/internationalCourierLog
 const internalEmailRoutes = require('./routes/internalEmail');
 const authOtpRoutes = require('./routes/authOtp');
 const article3dRoutes = require('./routes/article3d');
+const videoCallRoutes = require('./routes/videoCalls');
 
  
 // --- Environment Variable Validation ---
@@ -151,6 +152,7 @@ app.use('/logistics/courier-logs', courierLogsRoutes);
 app.use('/logistics/international-courier-logs', internationalCourierLogsRoutes);
 app.use('/internal', internalEmailRoutes);
 app.use('/article-3d', article3dRoutes);
+app.use('/video-calls', videoCallRoutes);
 // --- Core Routes ---
 app.get("/health", (req, res) => {
   res.json({
